@@ -1,4 +1,4 @@
-###Backend Developmeny
+###Backend Development
 
 1. Create git repo 
    git init 
